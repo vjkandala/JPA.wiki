@@ -11,6 +11,7 @@ It also provides Annotation like @Entity,@Id.
 EntityManagerFactory is initialized via persistence unit(persistence.xml which has name="LOCAL_PERSISTENCE").
 
 EntityManager instance is achieved via EntityManagerFactory.
+
 `Ex : `
 `EntityManagerFactory emf =Persistence.createEntityManagerFactory("testPersistenceUnit");`
 `EntityManager entityManager = emf.createEntityManager();`
