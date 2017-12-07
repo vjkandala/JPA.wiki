@@ -19,3 +19,8 @@ EntityManager instance is achieved via EntityManagerFactory.
 
 References : [logic big](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/jpa-kickstart/)
 
+Entity - Persistance Object which represents the table in the DB.It contains name where we can query db using this name.
+Ex : @Entity(name = "Student")
+
+By default database table is mapped by the entity name (as stated above). If table and entity name cannot be same then we can use @Table (along with @Entity).
+
