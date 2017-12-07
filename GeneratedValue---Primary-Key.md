@@ -7,4 +7,11 @@ Ex : @GeneratedValue(strategy = GenerationType.AUTO)
 
 Types of GenerationType - Auto, Sequence, Identity, Table.
 
+Two Types of Keys :
+
+Primary Key - table can have only single columns unique.
+Composite key - table can multiple columns unique.
+
+
+
 [Logic Big](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/jpa-primary-key/)
