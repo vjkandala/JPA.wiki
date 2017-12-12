@@ -13,8 +13,11 @@ EntityManagerFactory is initialized via persistence unit(persistence.xml which h
 EntityManager instance is achieved via EntityManagerFactory.
 
 `Ex : `
+
 `EntityManagerFactory emf =Persistence.createEntityManagerFactory("testPersistenceUnit");`
+
 `EntityManager entityManager = emf.createEntityManager();`
+
 `entityManager.getTransaction().begin();`
 
 References : [logic big](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/jpa-kickstart/)
