@@ -1,0 +1,14 @@
+
+1. An embeddable object cannot be directly persisted, or queried.
+
+2. Two Annotation are available - @Embedded and @Embeddable
+    a. @Embeddable - Defined on top the class
+    b. @Embedded - Defined in the class
+
+References : 
+
+https://en.wikibooks.org/wiki/Java_Persistence/Embeddables
+
+https://stackoverflow.com/questions/21143707/what-is-difference-between-entity-and-embeddable
+
+http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/embeddable-classes/
