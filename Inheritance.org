@@ -15,3 +15,11 @@ Types :
 @DiscriminatorValue is used on each persistable concrete class to specify a unique discriminator value.
 
 References : http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/single-table-inheritance/
+
+Joined Table : 
+
+[[http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/joined-table-inheritance/images/overview.png]]
+
+Table Per Class : 
+
+[[http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/table-per-class-inheritance/images/overview.png]]
