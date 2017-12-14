@@ -22,3 +22,13 @@ Ex :
 
 
 References : [Logic Big](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one-join-table/)
+
+***
+
+Bi-Directional : 
+
+Even the target Entity can referred to the Source Entity.
+
+Need to use MappedBy instead of @OnetoOne and should be used on the Target Entity
+
+***
