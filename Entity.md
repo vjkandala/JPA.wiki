@@ -17,3 +17,9 @@ You need your entities to be Serializable if you need to transfer them over-the-
 Just for the sake of persistence, Serializable is not needed, at least with Hibernate. But it is a best practice to make them Serializable.
 
 Reference : [StackOverflow](https://stackoverflow.com/questions/2020904/when-and-why-jpa-entities-should-implement-serializable-interface)
+
+Why we need no org constructor ? 
+
+Hibernate, and code in general that creates objects via reflection use Class<T>.newInstance() to create a new instance of your classes. This method requires a public no-arg constructor to be able to instantiate the object.
+
+Reference : [stackoverflow](https://stackoverflow.com/questions/2935826/why-does-hibernate-require-no-argument-constructor)
