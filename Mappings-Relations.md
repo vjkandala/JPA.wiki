@@ -16,4 +16,4 @@ Ex :>  @JoinTable(name = "MY_JOIN_TABLE",
 >           }
 >   )
 
-References : http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one-join-table/
+References : [Logic Big](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one-join-table/)
