@@ -1,0 +1,17 @@
+
+Types : 
+
+* Single Table 
+     @Inheritance(strategy = InheritanceType.SINGLE_TABLE)
+
+
+* Joined Table 
+     @Inheritance(strategy = InheritanceType.JOINED)
+* Table per Class
+     @Inheritance(strategy = InheritanceType.TABLE_PER_CLASS)
+
+@DiscrimatorColumn - is used on the root entity class to specify the discriminator column attributes. Discriminator is a way to differentiate rows belonging to different classes in the hierarchy.
+
+@DiscriminatorValue is used on each persistable concrete class to specify a unique discriminator value.
+
+References : http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/single-table-inheritance/
