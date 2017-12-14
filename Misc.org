@@ -21,3 +21,12 @@ The LAZY strategy specifies that data should only be fetched when it is first ac
 Ex : @OneToOne(fetch = FetchType.LAZY)
 
 References : http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/lazy-fetching/
+
+Optimistic Locking and Use of @Version :
+
+Simultaneous data access corrupt the data to avoid use @Version 
+
+Ex :  @Version
+      private long version;
+
+http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/optimistic-lock/
