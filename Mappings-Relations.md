@@ -29,7 +29,9 @@ Bi-Directional :
 
 Even the target Entity can referred to the Source Entity.
 
-Need to use MappedBy instead of @OnetoOne and should be used on the Target Entity
+Need to use MappedBy part of @OnetoOne and should be used on the Target Entity
+
+Ex :  @OneToOne(mappedBy = "refEntityB")
 
 References : [LogicBig](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one-bidirectional/)
 
