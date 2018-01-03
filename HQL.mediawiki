@@ -21,5 +21,6 @@ Query query = session.createQuery("from Student")
 
 Student student = (Student)query.list(); -- Returns all the records 
 
+https://www.youtube.com/watch?v=RuBfc8kfSas&index=21&list=PLsyeobzWxl7qBZtsEvp_n2A7sJs2MpF3r
 
 
