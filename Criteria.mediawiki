@@ -10,3 +10,17 @@ Criteria used to take more time to execute then HQL
 With Criteria we are safe with SQL Injection because of its dynamic query generation but in HQL as your queries are either fixed or parametrized, there is no safe from SQL Injection.
 
 https://www.java4s.com/hibernate/difference-between-hql-and-criteria-query-in-hibernate/
+
+//Example
+
+Criteria crit = session.createCriteria(Products.class);
+
+Criterion c1=Restrictions.gt("price", new Integer(12000));
+
+//price is our pojo class variable
+
+crit.add(c1); // adding criterion object to criteria class object
+
+List l = crit.list();
+
+https://www.java4s.com/hibernate/criteria-query-hibernate-criteria-query-introduction/
