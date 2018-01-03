@@ -6,5 +6,14 @@ SQL - session.createNativeQuery("select * from student") --> Returns ResultSet -
 HQL - session.createQuery("from Student") --> Returns List of Object. --- Student is class name 
       ex : Select rollNo from Student -- rollNo property, Student is className
 
+HQL Insert,Delete, Update and Select 
+
+Insert - In HQL, only the INSERT INTO … SELECT … is supported; there is no INSERT INTO … VALUES. HQL only support insert from another table. For example
+
+"insert into Object (id, name) select oo.id, oo.name from OtherObject oo";
+
+http://www.mkyong.com/hibernate/hibernate-query-examples-hql/
+
+
 
 
