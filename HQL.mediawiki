@@ -15,5 +15,9 @@ Insert - In HQL, only the INSERT INTO … SELECT … is supported; there is no I
 http://www.mkyong.com/hibernate/hibernate-query-examples-hql/
 
 
+//Example of HQL 
+Query query = session.createQuery("from Student")
+Student student = (Student)query.list(); -- Returns all the records 
+
 
 
