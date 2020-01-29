@@ -1,18 +1,13 @@
 One to One Mapping
 
 Object has references to another Object means object which has the reference is known as source object (owner of the relationship) , whereas, the object which is being referenced is known as target object.
-
-https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one/images/one-one.png
-
+Singl Entry in TABLE 1 has foreign key relation to Single entry in TABLE 2
 
 References : [Logic Big](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one/)
-
-
 
 Join Table : 
 intermediate table to persist the foreign-key/primary-key mapping. To achieve that we have to use @JoinTable annotation on the source (owner) entity side.
 
-https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one-join-table/images/one-one.png
 
 Ex :
  @JoinTable(name = "MY_JOIN_TABLE",joinColumns = {
@@ -39,3 +34,10 @@ Ex :  @OneToOne(mappedBy = "refEntityB")
 
 References : [LogicBig](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-one-bidirectional/)
 
+Many to One
+-----------
+Many-to-one association supports a source entity having a reference of multiple target entities (the target entity), this is similar to One to One mapping where we have multiple target entities
+To establish this relationship, @ManyToOne annotation is used in the source entity class. It is placed on the filed/property of the target entity.
+Multiple entries in TABLE 1 has foreign key relation to single entry in TABLE 2
+
+https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/many-to-one.html
