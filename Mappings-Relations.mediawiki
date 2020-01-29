@@ -36,7 +36,7 @@ References : [LogicBig](http://www.logicbig.com/tutorials/java-ee-tutorial/jpa/o
 
 Many to One
 -----------
-Many-to-one association supports a source entity having a reference of multiple target entities (the target entity), this is similar to One to One mapping where we have multiple target entities
+Many-to-one association : a source entity has a reference of multiple target entities (the target entity), this is similar to One to One mapping but we will have multiple target entities instead of only one target entity . Entity refers to one row in DB table .
 To establish this relationship, @ManyToOne annotation is used in the source entity class. It is placed on the filed/property of the target entity.
 Multiple entries in TABLE 1 has foreign key relation to single entry in TABLE 2
 
@@ -52,3 +52,20 @@ to map OneToMany we use @OneToMany annotation and @JoinColumn if column is defin
     private List<EntityB> entityBList;
 
 https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-many.html
+
+Many to Many
+-----------
+In this multiple entries in TABLE 1 has reference to multiple entries in TABLE 2 and vice versa
+For example we have table READER and SUBSCRIPTION . in many to many there will be intermediate table gets created to join many to many relation btw 2 tables 
+
+In the source table i.e. READER mention anotation @ManyToMany and @JoinTable.
+ @ManyToMany(cascade=CascadeType.ALL)
+    @JoinTable(name="READER_SUBSCRIPTIONS", joinColumns={@JoinColumn(referencedColumnName="ID")}
+                                        , inverseJoinColumns={@JoinColumn(referencedColumnName="ID")})  
+    private Set<SubscriptionEntity> subscriptions;
+
+In the target table i.e. SUBSCRIPTION include @ManyToMany annotation to the source reference
+@ManyToMany(mappedBy="subscriptions")
+    private Set<ReaderEntity> readers;
+
+https://howtodoinjava.com/hibernate/hibernate-many-to-many-mapping-using-annotations/
