@@ -41,3 +41,14 @@ To establish this relationship, @ManyToOne annotation is used in the source enti
 Multiple entries in TABLE 1 has foreign key relation to single entry in TABLE 2
 
 https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/many-to-one.html
+
+One to Many
+-----------
+In this single entry in TABLE 1 has multiple references in TABLE 2
+wrt JPA/Hibernate an entity has to maintain collection of reference of another entity .
+to map OneToMany we use @OneToMany annotation and @JoinColumn if column is defined on collection property of another entity 
+
+@OneToMany
+    private List<EntityB> entityBList;
+
+https://www.logicbig.com/tutorials/java-ee-tutorial/jpa/one-to-many.html
